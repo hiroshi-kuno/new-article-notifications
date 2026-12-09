@@ -5,9 +5,9 @@
     "url": "https://www.washingtonpost.com/elections/2026/11/24/look-how-much-republicans-fell-short-states-where-they-redrew-maps/",
     "published_time": "2026-11-24T14:45:00Z"
   },
-  "last_checked": "2026-12-09T05:16:38.749494Z",
+  "last_checked": "2026-12-09T19:37:50.698175Z",
   "etag": null,
   "last_modified": null,
-  "error_count": 0,
-  "last_error": null
+  "error_count": 1,
+  "last_error": "Request timeout after 15s"
 }
