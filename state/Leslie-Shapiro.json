@@ -5,9 +5,9 @@
     "url": "https://www.washingtonpost.com/nation/2026/12/12/tis-season-higher-holiday-travel-prices-find-out-how-much-more-youll-pay/",
     "published_time": "2026-12-12T17:48:15Z"
   },
-  "last_checked": "2026-12-14T23:50:54.310993Z",
+  "last_checked": "2026-12-15T17:13:13.350942Z",
   "etag": null,
   "last_modified": null,
-  "error_count": 0,
-  "last_error": null
+  "error_count": 1,
+  "last_error": "Request timeout after 15s"
 }
