@@ -5,9 +5,9 @@
     "url": "https://www.washingtonpost.com/climate-environment/2026/01/27/snow-records-storm/",
     "published_time": "2026-01-27T13:48:10Z"
   },
-  "last_checked": "2026-12-16T08:20:21.007088Z",
+  "last_checked": "2026-12-16T19:20:25.024848Z",
   "etag": null,
   "last_modified": null,
-  "error_count": 0,
-  "last_error": null
+  "error_count": 1,
+  "last_error": "Request timeout after 15s"
 }
