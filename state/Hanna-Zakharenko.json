@@ -5,9 +5,9 @@
     "url": "https://www.washingtonpost.com/politics/2024/12/06/federal-workers-map/",
     "published_time": "2024-12-06T11:00:00Z"
   },
-  "last_checked": "2026-12-23T04:38:41.937740Z",
+  "last_checked": "2026-12-23T11:57:22.608545Z",
   "etag": null,
   "last_modified": null,
-  "error_count": 0,
-  "last_error": null
+  "error_count": 1,
+  "last_error": "Request timeout after 15s"
 }
