@@ -5,9 +5,9 @@
     "url": "https://www.washingtonpost.com/climate-environment/interactive/2026/12/23/how-global-heat-2027-could-preview-temperatures-expected-2035/",
     "published_time": "2026-12-23T11:00:00Z"
   },
-  "last_checked": "2026-12-25T21:43:04.577328Z",
+  "last_checked": "2026-12-26T01:57:35.713463Z",
   "etag": null,
   "last_modified": null,
-  "error_count": 0,
-  "last_error": null
+  "error_count": 1,
+  "last_error": "Request timeout after 15s"
 }
